@@ -63,8 +63,8 @@ service cloud.firestore {
       return request.auth != null
         && request.auth.token.email_verified == true
         && request.auth.token.email in [
-          'jorqueragaspar58@gmail.com'
-          // , 'correo.hermana@ejemplo.com' // Descomentar y reemplazar para habilitar a tu hermana como admin
+          'jorqueragaspar58@gmail.com',
+          'almendra.jr18@gmail.com'
         ];
     }
 
